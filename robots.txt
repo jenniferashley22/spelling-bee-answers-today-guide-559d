@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jenniferashley22.github.io/spelling-bee-answers-today-guide-559d/sitemap.xml
